@@ -2,7 +2,7 @@ const TelegramBot = require('node-telegram-bot-api');
 const express = require('express');
 
 const token = '9233588941:AAExCKc9KZjK-UDspUNwIWRUCAEdxV7GnYU';
-const ADMIN_ID = '8516187208'; 
+const ADMIN_ID = '9286931884'; 
 const PAYMENT_LINK = 'https://razorpay.me/@VRConnect?amount=CVDUr6Uxp2FOGZGwAHntNg%3D%3D'; 
 
 const app = express();
